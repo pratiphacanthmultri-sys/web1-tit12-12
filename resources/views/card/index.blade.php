@@ -59,7 +59,7 @@
 
     .cute-textarea {
         resize: vertical;
-        min-height: 100px;
+        min-height: 100px;n
     }
 
     .cute-btn {
@@ -90,7 +90,7 @@
 
 <div class="cute-card-container">
     <h1 class="cute-card-header">🎀 สร้างการ์ดอวยพร 🎀</h1>
-    
+
     <form action="{{ route('card.index') }}" method="get">
         <div class="cute-form-group">
             <label for="to" class="cute-label">💌 ส่งถึง</label>
